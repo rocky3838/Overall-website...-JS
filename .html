@@ -1,0 +1,105 @@
+<html>
+<head>
+    <title>Overall website...JS</title>
+</head>
+<body>
+
+<h1><u>A wonderful, *simple world*....</u>🌎</h1>
+
+<p>Have you ever wondered about this world, this time, not deeply, but the basic things like maths.OK, i know math may not really be everyones jam but have you ever wondered who even thught of basic concepts like plus, minus, multiply ect? I have. And what about colors and their vibrant and diverse yet colorful world and how they look like and what exactly are they. Or about the small details in your life that you may not realise. Here, in this very website, venture with me as I, Viraj Bhatnagar guide you to those simple looking facts that are actually very complicated???!!!   </p>
+
+
+<h3>Maths, the study of numbers...</h3>
+
+At first glance, addition and multiplication seem like the friendliest faces in math—basic, predictable, and easy to
+master. You learn them in primary school, use them to split bills or count game points, and move on. But behind their
+simplicity lies a world of surprising complexity.
+<br><br>
+Take addition. It’s not just about putting two numbers together. In different number systems, addition behaves differently.
+Addition isn’t just stacking numbers. In computer science, it involves binary logic, carry-over algorithms, and even
+error detection in data transmission. In abstract math, addition morphs into group theory, where the rules of combining
+elements can get wildly creative.
+
+for eg,
+
+<br><br>
+
+   <script>
+        function sumof2numbers() {
+            let a, b, c;
+        a = 34583;
+        b = 83746;
+        c = a + b;
+
+        return c;
+        }
+        let sum = sumof2numbers();
+        document.write("The sum of 34583 and 83746 is: " + sum);
+</script>
+<br><br>
+Multiplication feels like repeated addition, right? Not quite. It’s the gateway to exponential growth, matrix
+transformations, and even quantum mechanics. Multiplying negative numbers, complex numbers, or matrices follows rules
+that defy everyday intuition.
+
+Even in real life:
+
+Adding time zones? Not so simple.
+
+Multiplying probabilities? That’s a whole statistical puzzle.
+
+Adding vectors in physics? You’re now dealing with direction and magnitude.for eg,
+<br><br>
+    <script>
+          function multiply2numbers() {
+                let a, b, c;
+          a = 34583;
+          b = 83746;
+          c = a * b;
+    
+          return c;
+          }
+          let product = multiply2numbers();
+          document.write("The product of 34583 and 83746 is: " + product);
+    </script>
+<br><br>
+So, the next time you see a simple addition or multiplication problem, remember: there’s a universe of complexity
+lurking beneath that straightforward surface. Math is full of surprises, and even the simplest operations can lead to
+deep and fascinating discoveries.And while these operations may wear a simple disguise, they’re secretly the architects of everything from video game
+physics to rocket trajectories.
+
+<h3>Colors, a beautiful display of life...</h3>
+
+<b>What is Color?</b>
+This is a question I get often and while my answer has gotten more refined over the years it’s still a complicated topic
+to understand. Most of us already have an idea of what color is but unfortunately we have been taught to think about
+color incorrectly.
+<br><br>
+An intelligent discussion about color will require us to delve into science just a bit, but I promise to keep the
+scientific points to a minimum and relevant to your understanding color. For all my student artists out there, I’ll
+attempt to define color in a single statement:
+<br><br>
+Color is the visual representation of light as it is reflected off of objects.
+<br><br>
+This definition is important because it helps us understand that color is not a property of an object but rather a
+property of light. The color we see is determined by the wavelengths of light that are reflected off of an object and
+into our eyes. For example, a red apple appears red because it reflects red wavelengths of light and absorbs all other
+wavelengths.
+<br><br>
+Let us play an iteractive game to understand this better:
+<br><br>
+    <input type="color" id="colorPicker" value="#ff0000">
+    <p id="selectedColor">Selected Color: #ff0000</p>
+
+    <script>
+        const colorPicker = document.getElementById('colorPicker');
+        const selectedColor = document.getElementById('selectedColor');
+
+        colorPicker.addEventListener('input', function() {
+            selectedColor.textContent = 'Selected Color: ' + colorPicker.value;
+            selectedColor.style.color = colorPicker.value;
+        });
+    </script>
+
+    cool right?
+</body>
+</html>
